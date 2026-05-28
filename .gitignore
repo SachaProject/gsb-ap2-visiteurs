@@ -1,0 +1,15 @@
+# Config sensible (creds DB)
+/modele/bd.inc.php
+
+# IDE
+/nbproject/
+/.vscode/
+/.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Runtime / uploads
+/photos/*
+!/photos/.gitkeep
